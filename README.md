@@ -2,6 +2,11 @@
 
 Stores leads from a website contact form and tracks them from new to contacted to converted.
 
+**Live demo:** https://future-fs-02-7ey1.onrender.com/
+
+The free server may take about a minute to wake up.
+
+
 ## Features
 - Public contact form that creates leads
 - Admin login (JWT, 8-hour session, rate-limited)
