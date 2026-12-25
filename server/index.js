@@ -19,6 +19,7 @@ const Lead = mongoose.model('Lead', new mongoose.Schema({
 }, { timestamps: true }));
 
 const app = express();
+app.set('trust proxy', 1);
 app.use(express.json({ limit: '20kb' }));
 const limit = max => rateLimit({ windowMs: 15 * 60 * 1000, limit: max });
 const same = (a, b) => timingSafeEqual(...[a, b].map(v => createHash('sha256').update(String(v)).digest()));
